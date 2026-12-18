@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — SMS Ledger</title>
+  <style>
+    :root {
+      --bg: #f6f8f8;
+      --card: #ffffff;
+      --ink: #132a2e;
+      --muted: #4b6569;
+      --accent: #0d5c63;
+      --accent-soft: #e6f2f2;
+      --border: #d7e3e4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 18px rgba(13, 92, 99, 0.06);
+    }
+    h1 {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-size: 1.85rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 22px;
+    }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.2rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      background: #eef4f4;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for SMS Ledger</h1>
+    <div class="meta">
+      Package Name: <code>in.smsledger.app</code> &bull; Effective Date: <strong>2026-12-18</strong>
+    </div>
+
+    <div class="highlight">
+      <strong>Summary:</strong> SMS Ledger operates <strong>100% offline on your device</strong>. The app does <strong>not</strong> request the Android <code>INTERNET</code> permission and does <strong>not</strong> collect, transmit, share, or sell your SMS messages, financial records, personal identifiers, or usage analytics.
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>
+      SMS Ledger is developed and published by <strong>Naimish Baranwal</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;). If you have any questions about this Privacy Policy or how SMS Ledger handles data on your device, contact us at:
+      <strong>naimishbaranwal@gmail.com</strong>.
+    </p>
+
+    <h2>2. Data Access &amp; On-Device Processing</h2>
+    <p>
+      SMS Ledger is an offline SMS-based personal money management and budgeting tool. All reading, parsing, AI extraction, categorization, and reporting happen exclusively inside the app on your Android phone.
+    </p>
+    <ul>
+      <li><strong>No Internet Access:</strong> SMS Ledger does not declare <code>android.permission.INTERNET</code>. No data leaves your phone over the network.</li>
+      <li><strong>No Third-Party SDKs:</strong> The app contains no advertising networks, analytics trackers, telemetry SDKs, or cloud crash-reporting services.</li>
+      <li><strong>No Cloud Sync or Cloud Backup:</strong> Android cloud backup and device-to-device data extraction are explicitly disabled (<code>android:allowBackup="false"</code> with strict exclusion rules) so your SMS and ledger database are never backed up to external servers.</li>
+    </ul>
+
+    <h2>3. Permissions We Request &amp; Why</h2>
+    <ul>
+      <li>
+        <strong>Read SMS (<code>android.permission.READ_SMS</code>):</strong>
+        Requested only after showing an in-app prominent disclosure and only when you explicitly initiate <em>Import SMS</em> or <em>Reset month</em>. The app queries SMS inbox messages strictly within the month range you select (sender address, timestamp, and message body) to identify financial debits, credits, merchants, account last-4 digits, references, and balances using an embedded on-device AI model. Non-financial messages remain solely on your device for local classification/review and are never transmitted anywhere.
+      </li>
+      <li>
+        <strong>Post Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong>
+        Used on Android 13+ solely to display a local status-bar notification showing extraction progress, pause/completion alerts, and a <em>Stop</em> button while background extraction runs.
+      </li>
+      <li>
+        <strong>Foreground Service &amp; Wake Lock (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>WAKE_LOCK</code>):</strong>
+        Used solely while you actively run on-device AI extraction so Android does not interrupt a multi-message extraction job in the middle.
+      </li>
+    </ul>
+
+    <h2>4. Data Storage, Retention &amp; Deletion</h2>
+    <p>
+      All imported SMS entries, AI extraction outputs, manual entries, and category edits are stored solely in a private local database on your device. You stay in complete control of this data at all times:
+    </p>
+    <ul>
+      <li><strong>Delete by Month:</strong> Open <em>Detail view &rarr; Reset</em> to delete a specific month&rsquo;s locally stored SMS entries.</li>
+      <li><strong>Delete Manual Entries:</strong> Tap any manual entry in the list/table and choose <em>Delete</em>.</li>
+      <li><strong>Delete All App Data:</strong> Open Android <em>Settings &rarr; Apps &rarr; SMS Ledger &rarr; Storage &rarr; Clear storage</em>, or uninstall the app to permanently remove all local data.</li>
+    </ul>
+
+    <h2>5. Data Sharing &amp; Transfers</h2>
+    <p>
+      We do not collect, sell, rent, disclose, or transfer any user data to any third party, server, or external service. Because all processing occurs locally on your device without network access, we never receive or have access to your SMS messages or financial records.
+    </p>
+
+    <h2>6. Children&rsquo;s Privacy</h2>
+    <p>
+      SMS Ledger is a personal finance and budgeting utility intended for general audiences and is not directed to children under the age of 13. We do not knowingly collect personal information from anyone.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      If we update SMS Ledger&rsquo;s features or this Privacy Policy in a future release, we will post the updated policy at this URL and update the Effective Date above.
+    </p>
+
+    <footer>
+      SMS Ledger (<code>in.smsledger.app</code>) &bull; Contact: <strong>naimishbaranwal@gmail.com</strong>
+    </footer>
+  </main>
+</body>
+</html>
